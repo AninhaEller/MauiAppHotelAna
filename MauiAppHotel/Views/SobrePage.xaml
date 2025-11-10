@@ -1,0 +1,36 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.SobrePage"
+             BackgroundColor="{StaticResource CorPrimaria}">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="20">
+            <Image Source="logo.png" HeightRequest="120" HorizontalOptions="Center" />
+
+            <Label Text="Hotel Aurora do Vale"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource CorTexto}"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Fundado em 1972 por Dona Cecília, o Hotel Aurora do Vale nasceu como uma pequena pousada entre montanhas e cachoeiras. Com apenas três quartos e um jardim florido, o hotel se tornou um refúgio para viajantes, artistas e casais em busca de paz."
+                   FontSize="18"
+                   TextColor="{StaticResource CorTexto}"
+                   HorizontalTextAlignment="Center" />
+
+            <Label Text="Hoje, o hotel combina tradição e modernidade. Os quartos mantêm detalhes rústicos, como janelas de madeira e colchas bordadas, mas oferecem tecnologia de ponta e serviços personalizados. Cada hóspede é convidado a viver sua própria história neste lugar mágico."
+                   FontSize="18"
+                   TextColor="{StaticResource CorTexto}"
+                   HorizontalTextAlignment="Center" />
+
+            <Label Text="Este aplicativo foi criado para preservar essa essência. Ao reservar, você não escolhe apenas uma acomodação — você escolhe fazer parte de uma narrativa que começou há mais de 50 anos."
+                   FontSize="18"
+                   TextColor="{StaticResource CorTexto}"
+                   HorizontalTextAlignment="Center" />
+
+            <Button Text="Voltar"
+                    Clicked="Voltar_Clicked"
+                    HorizontalOptions="Center" />
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
